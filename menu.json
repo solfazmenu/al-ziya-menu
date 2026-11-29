@@ -1260,9 +1260,9 @@
         },
         {
           "name": "CAPATI SARDIN",
-          "price": 5.83,
-          "sst": 5.83,
-          "harga": 5.5
+          "price": 6.36,
+          "sst": 6.36,
+          "harga": 6
         },
         {
           "name": "CAPATI TAMBAL",
@@ -1286,23 +1286,23 @@
         },
         {
           "name": "TOSAI BAWANG",
-          "price": 3.71,
-          "sst": 3.71,
-          "harga": 3.5,
+          "price": 3.18,
+          "sst": 3.18,
+          "harga": 3,
           "image": "images/menu/tosai-bawang.webp"
         },
         {
           "name": "TOSAI TELUR",
-          "price": 4.77,
-          "sst": 4.77,
-          "harga": 4.5,
+          "price": 4.24,
+          "sst": 4.24,
+          "harga": 4,
           "image": "images/menu/tosai-telur.webp"
         },
         {
           "name": "TOSAI BAWANG TELUR",
-          "price": 5.3,
-          "sst": 5.3,
-          "harga": 5,
+          "price": 4.77,
+          "sst": 4.77,
+          "harga": 4.5,
           "image": "images/menu/tosai-bawang-telur.webp"
         },
         {
@@ -1314,30 +1314,30 @@
         },
         {
           "name": "TOSAI GHEE",
-          "price": 6.36,
-          "sst": 6.36,
-          "harga": 6,
+          "price": 5.3,
+          "sst": 5.3,
+          "harga": 5,
           "image": "images/menu/tosai-ghee.webp"
         },
         {
           "name": "TOSAI PLANTA",
-          "price": 5.3,
-          "sst": 5.3,
-          "harga": 5,
+          "price": 4.24,
+          "sst": 4.24,
+          "harga": 4,
           "image": "images/menu/tosai-planta.webp"
         },
         {
           "name": "TOSAI CHEESE",
-          "price": 6.36,
-          "sst": 6.36,
-          "harga": 6,
+          "price": 5.3,
+          "sst": 5.3,
+          "harga": 5,
           "image": "images/menu/tosai-cheese.webp"
         },
         {
           "name": "TOSAI JANTAN",
-          "price": 6.36,
-          "sst": 6.36,
-          "harga": 6,
+          "price": 5.83,
+          "sst": 5.83,
+          "harga": 5.5,
           "image": "images/menu/tosai-jantan.webp"
         },
         {
@@ -1494,9 +1494,9 @@
         },
         {
           "name": "ROTI TELUR BAWANG CILI",
-          "price": 4.77,
-          "sst": 4.77,
-          "harga": 4.5
+          "price": 4.24,
+          "sst": 4.24,
+          "harga": 4
         },
         {
           "name": "ROTI TISSU",
@@ -1512,9 +1512,9 @@
         },
         {
           "name": "ROTI TELUR CHEESE",
-          "price": 6.36,
-          "sst": 6.36,
-          "harga": 6
+          "price": 6.89,
+          "sst": 6.89,
+          "harga": 6.5
         },
         {
           "name": "ROTI KAYA",
@@ -1619,7 +1619,7 @@
           "harga": 12
         },
         {
-          "name": "SUP AYAM",
+          "name": "SUP AYAM MAMAK",
           "price": 9.54,
           "sst": 9.54,
           "harga": 9
@@ -1668,9 +1668,9 @@
         },
         {
           "name": "AYAM GORENG MAMAK",
-          "price": 5.83,
-          "sst": 5.83,
-          "harga": 5.5
+          "price": 5.3,
+          "sst": 5.3,
+          "harga": 5
         }
       ]
     },
@@ -1761,7 +1761,7 @@
           "harga": 12
         },
         {
-          "name": "NASI BIRIYANIN DAGING GUM",
+          "name": "NASI BIRIYANI DAGING GUM",
           "price": 15.9,
           "sst": 15.9,
           "harga": 15
@@ -1852,9 +1852,9 @@
         },
         {
           "name": "NASI GORENG DAGING",
-          "price": 14.84,
-          "sst": 14.84,
-          "harga": 14
+          "price": 13.78,
+          "sst": 13.78,
+          "harga": 13
         },
         {
           "name": "NASI GORENG DAGING MERAH",
@@ -1870,9 +1870,9 @@
         },
         {
           "name": "NASI GORENG PAPRIK DAGING",
-          "price": 16.96,
-          "sst": 16.96,
-          "harga": 16
+          "price": 14.31,
+          "sst": 14.31,
+          "harga": 13.5
         },
         {
           "name": "NASI GORENG PAPRIK SOTONG",
@@ -1888,9 +1888,9 @@
         },
         {
           "name": "NASI GORENG PATTAYA",
-          "price": 10.6,
-          "sst": 10.6,
-          "harga": 10
+          "price": 10.07,
+          "sst": 10.07,
+          "harga": 9.5
         },
         {
           "name": "NASI GORENG SEAFOOD",
@@ -1965,7 +1965,7 @@
           "harga": 11
         },
         {
-          "name": "KUEY TEOW / BIHUN GORING UDANG",
+          "name": "KUEY TEOW / BIHUN GORENG UDANG",
           "price": 13.78,
           "sst": 13.78,
           "harga": 13
@@ -2014,21 +2014,21 @@
         },
         {
           "name": "KUEY TEOW / BIHUN SUP DAGING",
-          "price": 16.96,
-          "sst": 16.96,
-          "harga": 16
+          "price": 14.84,
+          "sst": 14.84,
+          "harga": 14
         },
         {
-          "name": "KUEY TEOW / BIHUN GORING IKAN MASIN",
+          "name": "KUEY TEOW / BIHUN GORENG IKAN MASIN",
           "price": 9.54,
           "sst": 9.54,
           "harga": 9
         },
         {
           "name": "KUEY TEOW / BIHUN TOMYAM",
-          "price": 9.01,
-          "sst": 9.01,
-          "harga": 8.5
+          "price": 9.54,
+          "sst": 9.54,
+          "harga": 9
         },
         {
           "name": "KUEY TEOW / BIHUN TOMYAM SEAFOOD",
@@ -2068,15 +2068,15 @@
         },
         {
           "name": "MEE GORENG DAGING",
-          "price": 15.37,
-          "sst": 15.37,
-          "harga": 14.5
+          "price": 13.78,
+          "sst": 13.78,
+          "harga": 13
         },
         {
           "name": "MEE GORENG KAMBING",
-          "price": 16.96,
-          "sst": 16.96,
-          "harga": 16
+          "price": 15.9,
+          "sst": 15.9,
+          "harga": 15
         },
         {
           "name": "MEE GORENG SEAFOOD",
@@ -2122,9 +2122,9 @@
         },
         {
           "name": "MEE SUP DAGING",
-          "price": 16.96,
-          "sst": 16.96,
-          "harga": 16
+          "price": 14.84,
+          "sst": 14.84,
+          "harga": 14
         },
         {
           "name": "MEE TOMYAM",
@@ -2140,9 +2140,9 @@
       "items": [
         {
           "name": "MAGGIE GORENG BIASA",
-          "price": 7.42,
-          "sst": 7.42,
-          "harga": 7
+          "price": 6.89,
+          "sst": 6.89,
+          "harga": 6.5
         },
         {
           "name": "MAGGIE GORENG AYAM",
@@ -2164,15 +2164,15 @@
         },
         {
           "name": "MAGGIE GORENG PATTAYA",
-          "price": 9.54,
-          "sst": 9.54,
-          "harga": 9
+          "price": 10.07,
+          "sst": 10.07,
+          "harga": 9.5
         },
         {
           "name": "MAGGIE GORENG PATTAYA AYAM",
-          "price": 15.37,
-          "sst": 15.37,
-          "harga": 14.5
+          "price": 14.31,
+          "sst": 14.31,
+          "harga": 13.5
         },
         {
           "name": "MAGGIE GORENG PATTAYA DOUBLE",
@@ -2194,9 +2194,9 @@
         },
         {
           "name": "MAGGIE GORENG KAMBING",
-          "price": 17.49,
-          "sst": 17.49,
-          "harga": 16.5
+          "price": 15.9,
+          "sst": 15.9,
+          "harga": 15
         },
         {
           "name": "MAGGIE GORENG KAMPUNG",
@@ -2246,6 +2246,12 @@
       "id": "sup-tomyam",
       "name": "SUP (TOMYAM)",
       "items": [
+        {
+          "name": "SUP AYAM",
+          "price": 10.6,
+          "sst": 10.6,
+          "harga": 10
+        },
         {
           "name": "SUP CAMPUR AYAM & DAGING",
           "price": 13.78,
@@ -2308,9 +2314,9 @@
         },
         {
           "name": "TOMYAM CAMPUR",
-          "price": 15.9,
-          "sst": 15.9,
-          "harga": 15
+          "price": 13.78,
+          "sst": 13.78,
+          "harga": 13
         }
       ]
     },
@@ -2493,12 +2499,6 @@
           "harga": 10
         },
         {
-          "name": "SOTONG GORENG KUNYI",
-          "price": 10.6,
-          "sst": 10.6,
-          "harga": 10
-        },
-        {
           "name": "SOTONG MASAK KICAP",
           "price": 10.6,
           "sst": 10.6,
@@ -2511,7 +2511,7 @@
           "harga": 10
         },
         {
-          "name": "SOTONG THOPONG",
+          "name": "SOTONG TEPUNG",
           "price": 10.6,
           "sst": 10.6,
           "harga": 10
