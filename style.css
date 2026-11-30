@@ -91,11 +91,11 @@ body {
   display: flex;
   align-items: center;
   gap: 8px;
-  min-height: 48px;
+  min-height: 56px;
   padding: 0 12px;
 }
 .header-logo {
-  width: 32px; height: 32px;
+  width: 48px; height: 48px;
   flex-shrink: 0;
 }
 .brand-name {
@@ -109,20 +109,19 @@ body {
   overflow: hidden;
   text-overflow: ellipsis;
 }
-/* Chicazza logo — right side of the mast, on a white pill so the red
-   lettering stays readable on the red bar. Tapping it jumps to its menu. */
+/* Chicazza logo — white vector straight on the red mast, right side.
+   Tapping it jumps to the Chicazza menu. */
 .partner-logo {
   flex-shrink: 0;
   display: flex;
   align-items: center;
-  height: 38px;
-  padding: 3px 10px;
-  border-radius: var(--radius-pill);
-  background: var(--surface);
+  min-height: 44px;
+  padding: 0 2px;
+  border-radius: 4px;
 }
 .partner-logo img {
   width: auto;
-  height: 32px;
+  height: 36px;
 }
 .partner-logo:focus-visible {
   outline: 2px solid var(--on-red);

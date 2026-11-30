@@ -110,6 +110,8 @@
       var items = [];
       c.items.forEach(function (raw, j) {
         var item = validateItem(raw, c.id, j);
+        // noSst categories (e.g. Chicazza): the price is final, shown without an SST label
+        if (item && c.noSst === true) { item.noSst = true; }
         if (item) { items.push(item); } else { skip++; }
       });
       if (sourceCount > 0 && items.length === 0) {
@@ -231,7 +233,7 @@
     }
     var total = h('p', 'row-price');
     total.appendChild(h('span', 'price-amount', 'RM ' + item.price.toFixed(2)));
-    total.appendChild(h('span', 'price-tag', LABEL_TOTAL));
+    if (!item.noSst) { total.appendChild(h('span', 'price-tag', LABEL_TOTAL)); }
     text.appendChild(total);
     if (item.bungkus !== null && item.bungkus !== undefined) {
       var bk = h('p', 'row-price-bungkus');
