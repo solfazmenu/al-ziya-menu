@@ -167,10 +167,12 @@
       text.appendChild(h('span', 'base-badge', BASE_BADGE));
       text.appendChild(h('p', 'row-name', item.name));
       if (item.description) { text.appendChild(h('p', 'row-desc', item.description)); }
-      var base = h('p', 'row-price-base');
-      base.appendChild(h('span', 'price-amount', 'RM ' + item.harga.toFixed(2)));
-      base.appendChild(h('span', 'price-tag', LABEL_BASE));
-      text.appendChild(base);
+      if (item.harga !== null && item.harga !== undefined) {
+        var base = h('p', 'row-price-base');
+        base.appendChild(h('span', 'price-amount', 'RM ' + item.harga.toFixed(2)));
+        base.appendChild(h('span', 'price-tag', LABEL_BASE));
+        text.appendChild(base);
+      }
       var total = h('p', 'row-price');
       total.appendChild(h('span', 'price-amount', 'RM ' + item.price.toFixed(2)));
       total.appendChild(h('span', 'price-tag', LABEL_TOTAL));
@@ -190,7 +192,9 @@
         if (a.description) { ltext.appendChild(h('p', 'addon-desc', a.description)); }
         li.appendChild(ltext);
         var lprice = h('div', 'addon-price');
-        lprice.appendChild(h('p', 'addon-price-base', '+ RM ' + a.harga.toFixed(2) + ' ' + LABEL_BASE));
+        if (typeof a.harga === 'number' && isFinite(a.harga)) {
+          lprice.appendChild(h('p', 'addon-price-base', '+ RM ' + a.harga.toFixed(2) + ' ' + LABEL_BASE));
+        }
         lprice.appendChild(h('p', 'addon-price-total', '+ RM ' + a.price.toFixed(2) + ' ' + LABEL_TOTAL));
         li.appendChild(lprice);
         list.appendChild(li);
@@ -198,8 +202,6 @@
       row.appendChild(list);
 
       var footer = h('div', 'addons-footer');
-      footer.appendChild(h('p', 'footer-top', START_AT_LABEL + ' RM ' + item.price.toFixed(2) + ' <span class="footer-small">' + LABEL_TOTAL + '</span>'));
-      // inject HTML for span... actually keep it clean with appendChild
       var fTop = h('p', 'footer-top', START_AT_LABEL + ' RM ' + item.price.toFixed(2) + ' ');
       fTop.appendChild(h('span', 'footer-small', LABEL_TOTAL));
       footer.appendChild(fTop);
