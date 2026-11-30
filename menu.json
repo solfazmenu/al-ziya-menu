@@ -1502,13 +1502,15 @@
           "name": "ROTI TISSU",
           "price": 5.3,
           "sst": 5.3,
-          "harga": 5
+          "harga": 5,
+          "image": "images/menu/roti-tissu.webp"
         },
         {
           "name": "ROTI SARANG BURUNG",
           "price": 6.36,
           "sst": 6.36,
-          "harga": 6
+          "harga": 6,
+          "image": "images/menu/roti-sarang-burung.webp"
         },
         {
           "name": "ROTI TELUR CHEESE",
@@ -1556,7 +1558,8 @@
           "name": "ROTI NAN GARLIC",
           "price": 6.36,
           "sst": 6.36,
-          "harga": 6
+          "harga": 6,
+          "image": "images/menu/roti-nan-garlic.webp"
         },
         {
           "name": "ROTI NAN CHEESE GARLIC",
@@ -1580,7 +1583,8 @@
           "name": "ROTI NAN CHEESE MOZZARELLA",
           "price": 9.54,
           "sst": 9.54,
-          "harga": 9
+          "harga": 9,
+          "image": "images/menu/roti-nan-cheese-mozzarella.webp"
         },
         {
           "name": "ROTI NAN BUTTER",
@@ -1604,7 +1608,8 @@
           "name": "BAKSO",
           "price": 8.48,
           "sst": 8.48,
-          "harga": 8
+          "harga": 8,
+          "image": "images/menu/bakso.webp"
         },
         {
           "name": "BAKSO MEE/BIHUN/MAGGIE",
@@ -1670,7 +1675,8 @@
           "name": "AYAM GORENG MAMAK",
           "price": 5.3,
           "sst": 5.3,
-          "harga": 5
+          "harga": 5,
+          "image": "images/menu/ayam-goreng-mamak.webp"
         }
       ]
     },
@@ -1682,7 +1688,8 @@
           "name": "TELUR MATA",
           "price": 1.59,
           "sst": 1.59,
-          "harga": 1.5
+          "harga": 1.5,
+          "image": "images/menu/telur-mata.webp"
         },
         {
           "name": "TELUR SEPARUH MASAK (1SET)",
@@ -1733,7 +1740,8 @@
           "price": 9.01,
           "sst": 9.01,
           "harga": 8.5,
-          "description": "Nasi lemak with a piece of chicken."
+          "description": "Nasi lemak with a piece of chicken.",
+          "image": "images/menu/nasi-lemak-ayam.webp"
         },
         {
           "name": "NASI LEMAK AYAM TELUR MATA",
@@ -1758,7 +1766,8 @@
           "name": "NASI BIRIYANI AYAM GUM",
           "price": 12.72,
           "sst": 12.72,
-          "harga": 12
+          "harga": 12,
+          "image": "images/menu/nasi-biriyani-ayam-gum.webp"
         },
         {
           "name": "NASI BIRIYANI DAGING GUM",
@@ -1788,7 +1797,8 @@
           "name": "NASI GORENG BIASA",
           "price": 6.89,
           "sst": 6.89,
-          "harga": 6.5
+          "harga": 6.5,
+          "image": "images/menu/nasi-goreng-biasa.webp"
         },
         {
           "name": "NASI GORENG KAMPUNG",
@@ -1818,7 +1828,8 @@
           "name": "NASI GORENG CINA",
           "price": 7.42,
           "sst": 7.42,
-          "harga": 7
+          "harga": 7,
+          "image": "images/menu/nasi-goreng-cina.webp"
         },
         {
           "name": "NASI GORENG CINA + AYAM",
@@ -1854,7 +1865,8 @@
           "name": "NASI GORENG DAGING",
           "price": 13.78,
           "sst": 13.78,
-          "harga": 13
+          "harga": 13,
+          "image": "images/menu/nasi-goreng-daging.webp"
         },
         {
           "name": "NASI GORENG DAGING MERAH",
@@ -1890,7 +1902,8 @@
           "name": "NASI GORENG PATTAYA",
           "price": 10.07,
           "sst": 10.07,
-          "harga": 9.5
+          "harga": 9.5,
+          "image": "images/menu/nasi-goreng-pattaya.webp"
         },
         {
           "name": "NASI GORENG SEAFOOD",
@@ -1926,7 +1939,8 @@
           "name": "NASI GORENG UDANG",
           "price": 13.78,
           "sst": 13.78,
-          "harga": 13
+          "harga": 13,
+          "image": "images/menu/nasi-goreng-udang.webp"
         }
       ]
     },
@@ -1938,7 +1952,8 @@
           "name": "KUEY TEOW / BIHUN GORENG",
           "price": 6.89,
           "sst": 6.89,
-          "harga": 6.5
+          "harga": 6.5,
+          "image": "images/menu/kuey-teow-bihun-goreng.webp"
         },
         {
           "name": "KUEY TEOW / BIHUN GORENG AYAM",
@@ -2058,7 +2073,8 @@
           "name": "MEE GORENG",
           "price": 6.89,
           "sst": 6.89,
-          "harga": 6.5
+          "harga": 6.5,
+          "image": "images/menu/mee-goreng.webp"
         },
         {
           "name": "MEE GORENG MAMAK",
@@ -2148,7 +2164,8 @@
           "name": "MAGGIE GORENG BIASA",
           "price": 6.89,
           "sst": 6.89,
-          "harga": 6.5
+          "harga": 6.5,
+          "image": "images/menu/maggie-goreng-biasa.webp"
         },
         {
           "name": "MAGGIE GORENG AYAM",
@@ -2226,7 +2243,8 @@
           "name": "MAGGIE SUP",
           "price": 7.42,
           "sst": 7.42,
-          "harga": 7
+          "harga": 7,
+          "image": "images/menu/maggie-sup.webp"
         },
         {
           "name": "MAGGIE SUP AYAM",
@@ -2286,13 +2304,15 @@
           "name": "SUP SAYUR",
           "price": 8.48,
           "sst": 8.48,
-          "harga": 8
+          "harga": 8,
+          "image": "images/menu/sup-sayur.webp"
         },
         {
           "name": "TOMYAM SEAFOOD",
           "price": 13.78,
           "sst": 13.78,
-          "harga": 13
+          "harga": 13,
+          "image": "images/menu/tomyam-seafood.webp"
         },
         {
           "name": "TOMYAM AYAM",
@@ -2316,7 +2336,8 @@
           "name": "TOMYAM UDANG",
           "price": 12.72,
           "sst": 12.72,
-          "harga": 12
+          "harga": 12,
+          "image": "images/menu/tomyam-udang.webp"
         },
         {
           "name": "TOMYAM CAMPUR",
@@ -2358,7 +2379,8 @@
           "name": "AYAM MASAK PAPRIK",
           "price": 10.6,
           "sst": 10.6,
-          "harga": 10
+          "harga": 10,
+          "image": "images/menu/ayam-masak-paprik.webp"
         },
         {
           "name": "AYAM MASAK PEDAS",
@@ -2376,7 +2398,8 @@
           "name": "AYAM GORENG KUNYIT",
           "price": 10.6,
           "sst": 10.6,
-          "harga": 10
+          "harga": 10,
+          "image": "images/menu/ayam-goreng-kunyit.webp"
         },
         {
           "name": "AYAM 3 RASA",
@@ -2430,7 +2453,8 @@
           "name": "DAGING MASAK KICAP",
           "price": 12.72,
           "sst": 12.72,
-          "harga": 12
+          "harga": 12,
+          "image": "images/menu/daging-masak-kicap.webp"
         },
         {
           "name": "DAGING MASAK 3 RASA",
@@ -2460,7 +2484,8 @@
           "name": "GORENG TEPUNG",
           "price": 10.6,
           "sst": 10.6,
-          "harga": 10
+          "harga": 10,
+          "image": "images/menu/udang-sotong-goreng-tepung.webp"
         },
         {
           "name": "MASAK PEDAS",
@@ -2520,7 +2545,481 @@
           "name": "SOTONG TEPUNG",
           "price": 10.6,
           "sst": 10.6,
-          "harga": 10
+          "harga": 10,
+          "image": "images/menu/sotong-tepung.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-sets",
+      "name": "CHICAZZA FRIED CHICKEN SETS",
+      "items": [
+        {
+          "name": "PARTY SET",
+          "price": 99.53,
+          "sst": 99.53,
+          "harga": 93.9,
+          "description": "20 pcs chicken, 8 pcs bun, fries, coleslaw, Pepsi/Coke 1 ltr",
+          "image": "images/chicazza/party-set.webp"
+        },
+        {
+          "name": "FAMILY SET",
+          "price": 57.13,
+          "sst": 57.13,
+          "harga": 53.9,
+          "description": "9 pcs chicken, 5 pcs bun, fries, coleslaw, Pepsi/Coke 1 ltr",
+          "image": "images/chicazza/family-set.webp"
+        },
+        {
+          "name": "JUMBO SET",
+          "price": 42.29,
+          "sst": 42.29,
+          "harga": 39.9,
+          "description": "6 pcs chicken, 3 pcs bun, fries, coleslaw, Pepsi/Coke 1 tin",
+          "image": "images/chicazza/jumbo-set.webp"
+        },
+        {
+          "name": "COUPLE SET",
+          "price": 28.51,
+          "sst": 28.51,
+          "harga": 26.9,
+          "description": "4 pcs chicken, 2 pcs bun, fries, coleslaw, Pepsi/Coke 1 tin",
+          "image": "images/chicazza/couple-set.webp"
+        },
+        {
+          "name": "DINNER SET",
+          "price": 24.27,
+          "sst": 24.27,
+          "harga": 22.9,
+          "description": "3 pcs chicken, 1 pcs bun, fries, coleslaw, Pepsi/Coke 1 tin",
+          "image": "images/chicazza/dinner-set.webp"
+        },
+        {
+          "name": "MEAL SET",
+          "price": 17.91,
+          "sst": 17.91,
+          "harga": 16.9,
+          "description": "2 pcs chicken, fries, coleslaw, Pepsi/Coke 1 tin",
+          "image": "images/chicazza/meal-set.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-chicken-meal",
+      "name": "CHICAZZA CHICKEN MEAL",
+      "items": [
+        {
+          "name": "FRIED CHICKEN",
+          "price": 7.31,
+          "sst": 7.31,
+          "harga": 6.9,
+          "image": "images/chicazza/fried-chicken.webp"
+        },
+        {
+          "name": "CHICKEN STRIPS",
+          "price": 8.37,
+          "sst": 8.37,
+          "harga": 7.9,
+          "image": "images/chicazza/chicken-strips.webp"
+        },
+        {
+          "name": "CHICKEN POPCORN",
+          "price": 11.55,
+          "sst": 11.55,
+          "harga": 10.9,
+          "image": "images/chicazza/chicken-popcorn.webp"
+        },
+        {
+          "name": "CHICKEN CHOP",
+          "price": 19.08,
+          "sst": 19.08,
+          "harga": 18,
+          "image": "images/chicazza/chicken-chop.webp"
+        },
+        {
+          "name": "BURGER SUPREME",
+          "price": 15.79,
+          "sst": 15.79,
+          "harga": 14.9,
+          "image": "images/chicazza/burger-supreme.webp"
+        },
+        {
+          "name": "NUGGETS",
+          "price": 7.31,
+          "sst": 7.31,
+          "harga": 6.9,
+          "image": "images/chicazza/nuggets.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-combo-boxes",
+      "name": "CHICAZZA COMBO BOXES",
+      "items": [
+        {
+          "name": "ZINGER BOX",
+          "price": 20.03,
+          "sst": 20.03,
+          "harga": 18.9,
+          "description": "1 pcs Zinger Burger, 1 pcs Chicken, Fries, Coleslaw, Pepsi/Coke",
+          "image": "images/chicazza/zinger-box.webp"
+        },
+        {
+          "name": "CLASSIC COMBO BOX",
+          "price": 17.91,
+          "sst": 17.91,
+          "harga": 16.9,
+          "description": "1 pcs Burger, 1 pcs Chicken, Fries, Coleslaw, Pepsi/Coke",
+          "image": "images/chicazza/classic-combo-box.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-burgers",
+      "name": "CHICAZZA BURGERS",
+      "items": [
+        {
+          "name": "CHICKEN BURGER",
+          "price": 6.25,
+          "sst": 6.25,
+          "harga": 5.9,
+          "image": "images/chicazza/chicken-burger.webp"
+        },
+        {
+          "name": "BEEF BURGER",
+          "price": 7.31,
+          "sst": 7.31,
+          "harga": 6.9,
+          "image": "images/chicazza/beef-burger.webp"
+        },
+        {
+          "name": "ZINGER MOZZARELLA BURGER",
+          "price": 16.85,
+          "sst": 16.85,
+          "harga": 15.9,
+          "image": "images/chicazza/zinger-mozzarella-burger.webp"
+        },
+        {
+          "name": "ZINGER BURGER",
+          "price": 10.49,
+          "sst": 10.49,
+          "harga": 9.9,
+          "image": "images/chicazza/zinger-burger.webp"
+        },
+        {
+          "name": "DOUBLE ZINGER BURGER",
+          "price": 13.67,
+          "sst": 13.67,
+          "harga": 12.9,
+          "image": "images/chicazza/double-zinger-burger.webp"
+        },
+        {
+          "name": "HOTDOG",
+          "price": 6.25,
+          "sst": 6.25,
+          "harga": 5.9,
+          "image": "images/chicazza/hotdog.webp"
+        },
+        {
+          "name": "SPICY FILLET BURGER",
+          "price": 8.48,
+          "sst": 8.48,
+          "harga": 8,
+          "image": "images/chicazza/spicy-fillet-burger.webp"
+        },
+        {
+          "name": "FISH BURGER",
+          "price": 7.31,
+          "sst": 7.31,
+          "harga": 6.9,
+          "image": "images/chicazza/fish-burger.webp"
+        },
+        {
+          "name": "PRAWN BURGER",
+          "price": 7.31,
+          "sst": 7.31,
+          "harga": 6.9,
+          "image": "images/chicazza/prawn-burger.webp"
+        },
+        {
+          "name": "ROTI CANAI ZINGER BURGER",
+          "price": 12.72,
+          "sst": 12.72,
+          "harga": 12,
+          "image": "images/chicazza/roti-canai-zinger-burger.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-wraps",
+      "name": "CHICAZZA WRAPS",
+      "items": [
+        {
+          "name": "NUGGETS WRAP",
+          "price": 9.43,
+          "sst": 9.43,
+          "harga": 8.9,
+          "image": "images/chicazza/nuggets-wrap.webp"
+        },
+        {
+          "name": "VEGETABLE WRAP",
+          "price": 7.31,
+          "sst": 7.31,
+          "harga": 6.9,
+          "image": "images/chicazza/vegetable-wrap.webp"
+        },
+        {
+          "name": "ZINGER WRAP",
+          "price": 9.43,
+          "sst": 9.43,
+          "harga": 8.9,
+          "image": "images/chicazza/zinger-wrap.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-oblong",
+      "name": "CHICAZZA OBLONG",
+      "items": [
+        {
+          "name": "FISH FILLET OBLONG",
+          "price": 7.31,
+          "sst": 7.31,
+          "harga": 6.9,
+          "image": "images/chicazza/fish-fillet-oblong.webp"
+        },
+        {
+          "name": "ZINGER SUPREME OBLONG",
+          "price": 8.37,
+          "sst": 8.37,
+          "harga": 7.9,
+          "image": "images/chicazza/zinger-supreme-oblong.webp"
+        },
+        {
+          "name": "VEGETABLE OBLONG",
+          "price": 6.25,
+          "sst": 6.25,
+          "harga": 5.9,
+          "image": "images/chicazza/vegetable-oblong.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-sandwich",
+      "name": "CHICAZZA SANDWICH",
+      "items": [
+        {
+          "name": "CLUB SANDWICH",
+          "price": 13.67,
+          "sst": 13.67,
+          "harga": 12.9,
+          "image": "images/chicazza/club-sandwich.webp"
+        },
+        {
+          "name": "ROTI CANAI SANDWICH",
+          "price": 7.42,
+          "sst": 7.42,
+          "harga": 7,
+          "image": "images/chicazza/roti-canai-sandwich.webp"
+        },
+        {
+          "name": "VEGETABLE CLUB SANDWICH",
+          "price": 10.49,
+          "sst": 10.49,
+          "harga": 9.9,
+          "image": "images/chicazza/vegetable-club-sandwich.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-loaded-fries",
+      "name": "CHICAZZA LOADED FRIES",
+      "items": [
+        {
+          "name": "CHEESE FRIES",
+          "price": 15.79,
+          "sst": 15.79,
+          "harga": 14.9,
+          "image": "images/chicazza/cheese-fries.webp"
+        },
+        {
+          "name": "ULTIMATE FRIES",
+          "price": 13.67,
+          "sst": 13.67,
+          "harga": 12.9,
+          "image": "images/chicazza/ultimate-fries.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-side-dish",
+      "name": "CHICAZZA SIDE DISH",
+      "items": [
+        {
+          "name": "FRENCH FRIES",
+          "price": 6.36,
+          "sst": 6.36,
+          "harga": 6,
+          "image": "images/chicazza/french-fries.webp"
+        },
+        {
+          "name": "WEDGES",
+          "price": 7.42,
+          "sst": 7.42,
+          "harga": 7,
+          "image": "images/chicazza/wedges.webp"
+        },
+        {
+          "name": "SALAD ARAB",
+          "price": 8.48,
+          "sst": 8.48,
+          "harga": 8,
+          "image": "images/chicazza/salad-arab.webp"
+        },
+        {
+          "name": "CURLY FRIES",
+          "price": 7.31,
+          "sst": 7.31,
+          "harga": 6.9,
+          "image": "images/chicazza/curly-fries.webp"
+        },
+        {
+          "name": "COLESLAW",
+          "price": 6.25,
+          "sst": 6.25,
+          "harga": 5.9,
+          "image": "images/chicazza/coleslaw.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-drinks-shakes",
+      "name": "CHICAZZA DRINKS / SHAKES",
+      "items": [
+        {
+          "name": "OREO SHAKE",
+          "price": 10.6,
+          "sst": 10.6,
+          "harga": 10,
+          "image": "images/chicazza/oreo-shake.webp"
+        },
+        {
+          "name": "CHOCOLATE SHAKE",
+          "price": 10.6,
+          "sst": 10.6,
+          "harga": 10,
+          "image": "images/chicazza/chocolate-shake.webp"
+        },
+        {
+          "name": "AVOCADO",
+          "price": 10.6,
+          "sst": 10.6,
+          "harga": 10,
+          "image": "images/chicazza/avocado.webp"
+        },
+        {
+          "name": "STRAWBERRY",
+          "price": 10.6,
+          "sst": 10.6,
+          "harga": 10,
+          "image": "images/chicazza/strawberry.webp"
+        },
+        {
+          "name": "LEMON MINT",
+          "price": 7.42,
+          "sst": 7.42,
+          "harga": 7,
+          "image": "images/chicazza/lemon-mint.webp"
+        },
+        {
+          "name": "DRAGON FRUIT",
+          "price": 10.6,
+          "sst": 10.6,
+          "harga": 10,
+          "image": "images/chicazza/dragon-fruit.webp"
+        },
+        {
+          "name": "POMEGRANATE",
+          "price": 10.6,
+          "sst": 10.6,
+          "harga": 10,
+          "image": "images/chicazza/pomegranate.webp"
+        },
+        {
+          "name": "GRAPE",
+          "price": 10.6,
+          "sst": 10.6,
+          "harga": 10,
+          "image": "images/chicazza/grape.webp"
+        },
+        {
+          "name": "BANANA",
+          "price": 10.6,
+          "sst": 10.6,
+          "harga": 10,
+          "image": "images/chicazza/banana.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicazza-flavour-soda",
+      "name": "CHICAZZA FLAVOUR SODA",
+      "items": [
+        {
+          "name": "STRAWBERRY SODA",
+          "price": 6.15,
+          "sst": 6.15,
+          "harga": 5.8,
+          "image": "images/chicazza/strawberry-soda.webp"
+        },
+        {
+          "name": "MANGO SODA",
+          "price": 6.15,
+          "sst": 6.15,
+          "harga": 5.8,
+          "image": "images/chicazza/mango-soda.webp"
+        },
+        {
+          "name": "SOURSOP SODA",
+          "price": 6.15,
+          "sst": 6.15,
+          "harga": 5.8,
+          "image": "images/chicazza/soursop-soda.webp"
+        },
+        {
+          "name": "BLUE LEMON SODA",
+          "price": 6.15,
+          "sst": 6.15,
+          "harga": 5.8,
+          "image": "images/chicazza/blue-lemon-soda.webp"
+        },
+        {
+          "name": "RED PUNCH SODA",
+          "price": 6.15,
+          "sst": 6.15,
+          "harga": 5.8,
+          "image": "images/chicazza/red-punch-soda.webp"
+        },
+        {
+          "name": "BLUE HAWAII SODA",
+          "price": 6.15,
+          "sst": 6.15,
+          "harga": 5.8,
+          "image": "images/chicazza/blue-hawaii-soda.webp"
+        },
+        {
+          "name": "PINEAPPLE SODA",
+          "price": 6.15,
+          "sst": 6.15,
+          "harga": 5.8,
+          "image": "images/chicazza/pineapple-soda.webp"
+        },
+        {
+          "name": "GREEN APPLE SODA",
+          "price": 6.15,
+          "sst": 6.15,
+          "harga": 5.8,
+          "image": "images/chicazza/green-apple-soda.webp"
         }
       ]
     }

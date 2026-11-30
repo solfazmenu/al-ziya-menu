@@ -371,18 +371,32 @@
     new window.ResizeObserver(measureSticky).observe(stickyZone);
   }
 
-  rail.addEventListener('click', function (e) {
-    var btn = e.target.closest('.rail-item');
-    if (!btn) { return; }
-    var section = document.getElementById('cat-' + btn.getAttribute('data-cat'));
-    if (!section) { return; }
+  function scrollToSection(section) {
     var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     window.scrollTo({
       top: section.getBoundingClientRect().top + window.pageYOffset - stickyHeight() - 8,
       behavior: reduced ? 'auto' : 'smooth'
     });
+  }
+
+  rail.addEventListener('click', function (e) {
+    var btn = e.target.closest('.rail-item');
+    if (!btn) { return; }
+    var section = document.getElementById('cat-' + btn.getAttribute('data-cat'));
+    if (!section) { return; }
+    scrollToSection(section);
     btn.focus();
   });
+
+  /* Chicazza logo in the mast: jump to the first Chicazza section on screen */
+  var partnerLogo = document.getElementById('partner-logo');
+  if (partnerLogo) {
+    partnerLogo.addEventListener('click', function (e) {
+      e.preventDefault();
+      var section = grid.querySelector('.cat-section[id^="cat-chicazza"]');
+      if (section) { scrollToSection(section); }
+    });
+  }
 
   /* ---------- price slider ---------- */
 

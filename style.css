@@ -109,6 +109,25 @@ body {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+/* Chicazza logo — right side of the mast, on a white pill so the red
+   lettering stays readable on the red bar. Tapping it jumps to its menu. */
+.partner-logo {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  height: 38px;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+}
+.partner-logo img {
+  width: auto;
+  height: 32px;
+}
+.partner-logo:focus-visible {
+  outline: 2px solid var(--on-red);
+  outline-offset: 2px;
+}
 
 /* Sticky zone — mast + search + chips, opaque, hairline instead of shadow */
 .sticky-zone {
