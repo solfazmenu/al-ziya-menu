@@ -18,6 +18,17 @@ Customers open it on their phones to browse categories, search dishes and filter
 - `_headers` = Netlify cache/security headers. `netlify.toml` = publish ".", no build command.
 - Local run: `python -m http.server 8080` → http://localhost:8080 (file:// won't load menu.json).
 
+## Likes (Firebase)
+- `likes.js` (ES module): heart on every dish + "MOST LOVED" section (top 6) at the top of the list
+  and the rail. `app.js` gives each dish an id (`<categoryId>__<name-slug>`) and fires `menu:rendered`.
+  Renaming a dish or category gives it a new id, so its likes start again from 0.
+- Firebase project `al-ziya-menu` (account solfazmenu@gmail.com), Firestore (default) in asia-southeast1,
+  anonymous sign-in. Data: `stats/likes` {counts: {dishId: n}, last} + `likes/<uid>~<dishId>`.
+- The web config in `likes.js` is public by design (not a secret); access is controlled by `firestore.rules`.
+- Deploy rules: `npx firebase-tools deploy --only firestore:rules --account solfazmenu@gmail.com --project al-ziya-menu`
+- Test locally: `npx firebase-tools emulators:start --only auth,firestore --project demo-alziya`,
+  then open http://localhost:8080/?emulator
+
 ## Design rules
 - Red/white editorial style, serif headings, prices in red with tabular figures. Keep it.
 - Mobile first (most visitors use phones). Test at 390px and 1200px wide.

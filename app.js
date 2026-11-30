@@ -57,6 +57,7 @@
   function S(v) { return typeof v === 'string' && v.trim().length > 0; }
   // Let long names like "MEE/BIHUN/MAGGIE" wrap after a slash instead of mid-word
   function breakable(name) { return name.replace(/\//g, '/​'); }
+  function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
 
   /* ---------- validation ---------- */
 
@@ -114,6 +115,8 @@
         var item = validateItem(raw, c.id, j);
         // noSst categories (e.g. Chicazza): the price is final, shown without an SST label
         if (item && c.noSst === true) { item.noSst = true; }
+        // stable id per dish, used by the likes feature (likes.js)
+        if (item) { item.id = slug(c.id) + '__' + slug(item.name); }
         if (item) { items.push(item); } else { skip++; }
       });
       if (sourceCount > 0 && items.length === 0) {
@@ -244,6 +247,7 @@
     }
     row.appendChild(imgWrap);
     row.appendChild(text);
+    row.setAttribute('data-dish', item.id);
     return row;
   }
 
@@ -305,8 +309,20 @@
       section.appendChild(rows);
       grid.appendChild(section);
     });
+    // let likes.js add hearts and the "Most loved" section to the fresh list
+    document.dispatchEvent(new CustomEvent('menu:rendered', {
+      detail: { filtered: qry.length > 0 || budgetLimited() }
+    }));
     updateActiveSection(); // spy after a render, count/heading changes included
   }
+
+  /* Small API for likes.js (a separate module, so the menu works without it) */
+  window.alziyaMenu = {
+    categories: function () { return cats; },
+    buildRow: buildRow,
+    buildHeading: buildHeading,
+    refreshSpy: function () { updateActiveSection(); }
+  };
 
   /* ---------- category rail ---------- */
 

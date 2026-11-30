@@ -3,3 +3,7 @@ node_modules/
 Thumbs.db
 .env
 PROJECT_AUDIT.md
+
+# Firebase emulator / CLI logs
+*-debug.log
+.firebase/

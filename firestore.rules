@@ -1,0 +1,143 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Visitors are signed in with Firebase Anonymous Auth (no name, email or
+// any personal data is stored). Every rule below requires that sign-in.
+//
+// Document: stats/likes   (the only document in "stats")
+// Fields:
+//   - counts: map<dishId, int> (required, <= 600 keys, every value >= 0)
+//             like count per dish. dishId = "<categoryId>__<dish-slug>"
+//   - last:   string (required, "" or a dishId, <= 140 chars)
+//             the dish changed by the latest write; lets the rules know
+//             which tracking document has to change in the same batch
+//
+// Collection: likes
+// Document ID: "<uid>~<dishId>"   (one per visitor per dish)
+// Fields:
+//   - uid:  string (required, immutable) - the visitor's anonymous uid
+//   - dish: string (required, immutable) - the dishId that was liked
+//
+// A like is one batch: create likes/<uid>~<dish> + counts[dish] += 1.
+// An unlike is one batch: delete that document + counts[dish] -= 1.
+// The rules check both halves against each other, so a count can only move
+// by one per visitor per dish.
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===========================================================
+    // Helper Functions
+    // ===========================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // "<categoryId>__<dish-slug>", lowercase letters, digits and dashes
+    function isValidDishId(d) {
+      return d is string && d.size() >= 4 && d.size() <= 140 &&
+        d.matches('^[a-z0-9-]+__[a-z0-9-]+$');
+    }
+
+    function statsPath() {
+      return /databases/$(database)/documents/stats/likes;
+    }
+
+    function likePath(uid, dish) {
+      return /databases/$(database)/documents/likes/$(uid + '~' + dish);
+    }
+
+    // ===========================================================
+    // Domain Validators
+    // ===========================================================
+
+    function isValidStats(data) {
+      return data.keys().hasAll(['counts', 'last']) &&
+        data.keys().hasOnly(['counts', 'last']) &&
+        data.counts is map && data.counts.size() <= 600 &&
+        data.last is string && data.last.size() <= 140;
+    }
+
+    function isValidLike(data, likeId) {
+      return data.keys().hasAll(['uid', 'dish']) &&
+        data.keys().hasOnly(['uid', 'dish']) &&
+        data.uid is string && data.uid == request.auth.uid &&
+        isValidDishId(data.dish) &&
+        likeId == data.uid + '~' + data.dish;
+    }
+
+    // The stats write must change exactly one count (the dish named in
+    // "last") by exactly +1 / -1, and the visitor's tracking document must
+    // be created / deleted in the same batch.
+    function isValidCountChange() {
+      let after = request.resource.data;
+      let dish = after.last;
+      let oldCount = resource.data.counts.get(dish, 0);
+      let newCount = after.counts.get(dish, -1);
+      let uid = request.auth.uid;
+      return isValidStats(after) &&
+        isValidDishId(dish) &&
+        after.diff(resource.data).affectedKeys().hasOnly(['counts', 'last']) &&
+        after.counts.diff(resource.data.counts).affectedKeys().hasOnly([dish]) &&
+        newCount is int &&
+        (
+          // like: no tracking doc before, one after
+          (newCount == oldCount + 1 &&
+            !exists(likePath(uid, dish)) &&
+            existsAfter(likePath(uid, dish))) ||
+          // unlike: tracking doc before, gone after, never below zero
+          (newCount == oldCount - 1 && newCount >= 0 &&
+            exists(likePath(uid, dish)) &&
+            !existsAfter(likePath(uid, dish)))
+        );
+    }
+
+    // The matching stats change for a tracking-doc create (+1) or delete (-1)
+    function statsChangedBy(dish, delta) {
+      let before = get(statsPath()).data;
+      let after = getAfter(statsPath()).data;
+      return after.last == dish &&
+        after.counts.get(dish, -1) == before.counts.get(dish, 0) + delta;
+    }
+
+    // ===========================================================
+    // Rules
+    // ===========================================================
+
+    match /stats/{statId} {
+      allow read: if isAuthenticated() && statId == 'likes';
+      // first visitor ever creates the empty counter document
+      allow create: if isAuthenticated() && statId == 'likes' &&
+        request.resource.data.counts == {} && request.resource.data.last == '' &&
+        isValidStats(request.resource.data);
+      allow update: if isAuthenticated() && statId == 'likes' && isValidCountChange();
+      allow delete: if false;
+    }
+
+    match /likes/{likeId} {
+      // a visitor may only see their own likes (to show which hearts are filled)
+      allow read: if isAuthenticated() && resource.data.uid == request.auth.uid;
+      allow create: if isAuthenticated() &&
+        isValidLike(request.resource.data, likeId) &&
+        statsChangedBy(request.resource.data.dish, 1);
+      allow update: if false;
+      allow delete: if isOwner(resource.data.uid) &&
+        statsChangedBy(resource.data.dish, -1);
+    }
+
+    // everything else is closed
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
