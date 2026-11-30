@@ -55,6 +55,8 @@
     return n;
   }
   function S(v) { return typeof v === 'string' && v.trim().length > 0; }
+  // Let long names like "MEE/BIHUN/MAGGIE" wrap after a slash instead of mid-word
+  function breakable(name) { return name.replace(/\//g, '/​'); }
 
   /* ---------- validation ---------- */
 
@@ -167,7 +169,7 @@
       cardSeq++;
       var text = h('div', 'row-text');
       text.appendChild(h('span', 'base-badge', BASE_BADGE));
-      text.appendChild(h('p', 'row-name', item.name));
+      text.appendChild(h('p', 'row-name', breakable(item.name)));
       if (item.description) { text.appendChild(h('p', 'row-desc', item.description)); }
       if (item.harga !== null && item.harga !== undefined) {
         var base = h('p', 'row-price-base');
@@ -223,7 +225,7 @@
     }
     cardSeq++;
     var text = h('div', 'row-text');
-    text.appendChild(h('p', 'row-name', item.name));
+    text.appendChild(h('p', 'row-name', breakable(item.name)));
     if (item.description) { text.appendChild(h('p', 'row-desc', item.description)); }
     if (item.harga !== null && item.harga !== undefined) {
       var base = h('p', 'row-price-base');
