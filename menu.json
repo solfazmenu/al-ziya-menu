@@ -1911,6 +1911,12 @@
           "harga": 12
         },
         {
+          "name": "NASI GORENG TOMYAM",
+          "price": 9.54,
+          "sst": 9.54,
+          "harga": 9
+        },
+        {
           "name": "NASI GORENG USA",
           "price": 14.84,
           "sst": 14.84,
@@ -2128,9 +2134,9 @@
         },
         {
           "name": "MEE TOMYAM",
-          "price": 11.66,
-          "sst": 11.66,
-          "harga": 11
+          "price": 9.54,
+          "sst": 9.54,
+          "harga": 9
         }
       ]
     },
