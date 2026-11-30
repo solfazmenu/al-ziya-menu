@@ -7,3 +7,7 @@ PROJECT_AUDIT.md
 # Firebase emulator / CLI logs
 *-debug.log
 .firebase/
+
+# Research notes and reports (not part of the website)
+research_notes/
+reports/
